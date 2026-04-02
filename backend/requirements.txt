@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+matplotlib
+google-genai
+python-multipart
+python-dotenv
+seaborn
+scipy
